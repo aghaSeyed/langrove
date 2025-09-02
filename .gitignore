@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Env files
+.env
+.env.*
+
+# IDE / Editor
+.idea/
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+
+# Coverage / test
+.coverage
+htmlcov/
+pytest_cache/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Data & logs
+data/
+!data/.gitkeep
+
+# Docker
+*.log
+
+
